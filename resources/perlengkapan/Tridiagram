@@ -1,0 +1,48 @@
+BUKUTAMU_ENTERPRISE/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── Auth/
+│   │   │   │   └── ControllerAuth.php
+│   │   │   ├── Dashboard/
+│   │   │   │   └── ControllerDashboard.php
+│   │   │   ├── Master/
+│   │   │   │   └── ControllerUser.php
+│   │   │   └── Transaksi/
+│   │   │       └── ControllerAttendance.php (Buku Tamu)
+│   │   └── Middleware/
+│   │       └── RoleMiddleware.php
+│   │
+│   └── Models/
+│       ├── ModelUser.php
+│       └── ModelAttendance.php
+│
+├── resources/
+│   ├── views/
+│   │   ├── layouts/
+│   │   │   ├── app.blade.php
+│   │   │   └── sidebar.blade.php
+│   │   │
+│   │   ├── dashboard/
+│   │   │   └── index.blade.php
+│   │   │
+│   │   ├── attendances/ (Modul Buku Tamu)
+│   │   │   ├── index.blade.php   (Data Attendance)
+│   │   │   ├── create.blade.php  (Input Buku Tamu)
+│   │   │   └── edit.blade.php
+│   │   │
+│   │   ├── user/ (Master User)
+│   │   │   ├── index.blade.php
+│   │   │   ├── create.blade.php
+│   │   │   └── edit.blade.php
+│   │   │
+│   │   ├── landing/
+│   │   │   └── index.blade.php
+│   │   │
+│   │   └── auth/
+│   │       └── login.blade.php
+│
+├── routes/
+│   └── web.php
+└── .env
